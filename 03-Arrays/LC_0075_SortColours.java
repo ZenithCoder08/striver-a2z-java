@@ -1,6 +1,11 @@
 import java.util.Arrays;
 
-
+/**
+ * Problem: Sort Colors (LeetCode 75)
+ * Pattern: Three Pointers (Dutch National Flag Algorithm)
+ * Bottleneck Fixed: Replaces O(N^2) Selection Sort with a single O(N) pass using fixed value bounds (0, 1, 2).
+ * Complexity: Time O(N) | Space O(1)
+ */
 
 public class LC_0075_SortColours {
     public static void sortColours(int[] nums){
